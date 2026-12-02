@@ -2,7 +2,7 @@
 
 **Desenvolvedor Python · Dados e aplicações web**
 
-Desenvolvo APIs, aplicações web e projetos com dados públicos. Antes de migrar para a tecnologia, trabalhei mais de sete anos na indústria, onde desenvolvi experiência com processos, trabalho em equipe e resolução de problemas.
+Desenvolvo APIs, aplicações web e projetos com dados públicos. Antes de migrar para a tecnologia, trabalhei mais de sete anos na indústria, onde aprendi a trabalhar em equipe, lidar com processos e resolver problemas.
 
 ## Projetos em destaque
 
@@ -13,10 +13,12 @@ Desenvolvo APIs, aplicações web e projetos com dados públicos. Antes de migra
 
 ## Tecnologias
 
-- **Linguagens:** Python, SQL, JavaScript e TypeScript
-- **Backend e dados:** Flask, FastAPI, APIs REST e PostgreSQL
-- **Interfaces:** HTML, CSS, LESS, Streamlit, Canvas 2D e PixiJS
-- **Ferramentas:** Git, GitHub, Docker, Grunt e Vite
+| Área | Tecnologias |
+| --- | --- |
+| Linguagens | Python, SQL, JavaScript e TypeScript |
+| Backend e dados | Flask, FastAPI, APIs REST e PostgreSQL |
+| Interfaces | HTML, CSS, LESS, Streamlit, Canvas 2D e PixiJS |
+| Ferramentas | Git, GitHub, Docker, Grunt e Vite |
 
 ## Formação e estudos
 

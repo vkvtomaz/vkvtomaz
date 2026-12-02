@@ -1,91 +1,31 @@
-# 👋 Olá! Eu sou o Vinicius Tomaz (> Em desenvolvimento 🚧)
+# Vinicius Tomaz
 
-💻 **Desenvolvedor em formação | Python | Dados | Inteligência Artificial**
+**Desenvolvedor Python · Dados e aplicações web**
 
-Sou uma pessoa curiosa, comunicativa e gosto de entender **como as coisas funcionam**.
+Desenvolvo APIs, aplicações web e projetos com dados públicos. Antes de migrar para a tecnologia, trabalhei mais de sete anos na indústria, onde desenvolvi experiência com processos, trabalho em equipe e resolução de problemas.
 
-Depois de mais de sete anos trabalhando na indústria, decidi mudar minha trajetória profissional e entrar na área de tecnologia. Sou Recém Formado em **Análise e Desenvolvimento de Sistemas** e complemento minha formação com o programa **Entra21** e **Curso Python na EBAC**, com foco em programação em Python, dados e Inteligência Artificial. Atualmente curso Pós-Graduação em Engenharia de Software com Inteligência Artificial.
+## Projetos em destaque
 
-Gosto muito de aprender coisas novas, e sentir que estou evoluindo junto com o mundo.
+- **De Olho nas Obras — Blumenau.** Portal colaborativo para acompanhar obras e serviços públicos. O projeto integra coleta em Python, uma API em FastAPI e uma interface em TypeScript. O levantamento inicial reuniu 483 registros do portal municipal. [Repositório](https://github.com/vkvtomaz/olho-nas-obras-bnu)
+- **Oktoberfest Control.** Sistema de cartões de consumo para eventos, com cadastro, recargas, compras e histórico. A API em Flask e o PostgreSQL tratam as operações de saldo como transações. [Repositório](https://github.com/vkvtomaz/oktoberfest-control) · [Demonstração](https://oktoberfestcontrol.streamlit.app/)
+- **OAKHEAVEN.** Jogo web autoral que combina coleta de recursos, travessia e defesa de torres. Desenvolvido em TypeScript com PixiJS 8 e Vite. [Repositório](https://github.com/vkvtomaz/oakheaven) · [Jogar](https://oakheaven.vercel.app/)
+- **Roleta Dourada.** Simulador responsivo com fichas fictícias, animação em Canvas 2D e efeitos com Web Audio API. [Repositório](https://github.com/vkvtomaz/roleta-dourada) · [Jogar](https://roleta-dourada-tmz7.vercel.app/)
 
----
+## Tecnologias
 
-## 🚀 Atualmente estudando
+- **Linguagens:** Python, SQL, JavaScript e TypeScript
+- **Backend e dados:** Flask, FastAPI, APIs REST e PostgreSQL
+- **Interfaces:** HTML, CSS, LESS, Streamlit, Canvas 2D e PixiJS
+- **Ferramentas:** Git, GitHub, Docker, Grunt e Vite
 
-* 🐍 Python
-* 🤖 Machine Learning
-* 📊 Análise de Dados
-* 🧠 Inteligência Artificial
-* 🗄️ SQL e bancos de dados
-* 🌐 APIs e desenvolvimento web
-* 🔧 Git e GitHub
+## Formação e estudos
 
----
+- **Análise e Desenvolvimento de Sistemas** — graduação concluída
+- **Engenharia de Software com Inteligência Artificial** — pós-graduação em andamento
+- **Formação complementar** — Entra21 e curso de Python na EBAC
 
-## 🛠️ Tecnologias
+Também estudo análise de dados e aprendizado de máquina com Pandas, NumPy, Matplotlib e scikit-learn.
 
-**Linguagens**
+## Contato
 
-`Python` `SQL` `JavaScript` `HTML5` `CSS3` 
-
-**Dados & IA**
-
-`Pandas` `NumPy` `Scikit-learn` `NLTK` `Matplotlib`
-
-**Desenvolvimento**
-
-`Django` `Streamlit` `APIs REST`
-
-**Ferramentas**
-
-`Git` `GitHub` `VS Code` `Flow`
-
----
-
-
-
-Aqui no perfil você encontrará projetos desenvolvidos durante minha formação e também projetos próprios, explorando diferentes áreas da tecnologia (incluindo colaborações como 🎵 Simplificando Cifras - Atualmente privado) contendo:
-
-### 🌐 Landing Pages Responsivas
-
-Uso de HTML e CSS/JavaScript de forma semântica, respeitando clean code e responsividade.
-
-### 🤖 Machine Learning
-
-Projetos envolvendo classificação, regressão, análise de sentimentos e técnicas de agrupamento (*clustering*).
-
-### 📊 Análise de Dados
-
-Exploração e visualização de dados utilizando Python, Pandas, NumPy e bibliotecas de visualização.
-
-e mais um pouco.......
-
----
-
-## 🧠 Um pouco sobre mim
-
-Gosto de aprender coisas novas e, principalmente, de descobrir **por que** elas funcionam.
-
-Minha experiência anterior na indústria me ensinou muito sobre responsabilidade, trabalho em equipe, resolução de problemas e processos. Agora estou trazendo essa experiência para uma nova área e construindo minha carreira em tecnologia.
-
-Tenho uma coisa que considero essencial:
-
-**curiosidade para continuar aprendendo.**
-
----
-
-## 🎯 Objetivo
-
-Construir minha carreira na área de tecnologia, desenvolvendo soluções utilizando **Python, Dados e Inteligência Artificial**, enquanto continuo ampliando meus conhecimentos em desenvolvimento de software.
-
----
-
-## 📫 Vamos conversar?
-
-Se quiser trocar uma ideia sobre tecnologia, Python, projetos ou oportunidades, fique à vontade para entrar em contato.
-
-🔗 **LinkedIn:** [@Vinicius Tomaz(www.linkedin.com/in/vinicius-tomaz-59929b282)
-
----
-
-⭐ *Este perfil está em constante construção, assim como minha jornada na tecnologia.*
+[LinkedIn · Vinicius Tomaz](https://www.linkedin.com/in/vinicius-tomaz-59929b282/)
